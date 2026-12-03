@@ -22,16 +22,16 @@ export const navItems = [
 ] as const;
 
 export const personal = {
-  name: "Bhargav Lende",
+  name: "Bhargav Lende.",
   initials: "Bhrgv",
-  role: "Final-year Computer Science Student",
+  role: "Final-year Data Science Student",
   tagline: "Trying to gain a little more experience with every build.",
   location: "Nagpur, India",
   availability: "Open to internships and graduate roles",
   email: "bhargavlende11@gmail.com",
   greeting: "Hey there, I'm",
   intro:
-    "I'm into data analysis, uncovering insights through dashboards, continuously exploring AI, and building things for the web.",
+    "I'm into exploring data, uncovering trends, turning insights into dashboards, discovering what AI can do, and building things for the web.",
   resumePath: "/resume/resume.pdf",
   resumeLabel: "Resume",
   profileImage: "/images/profile.svg",
@@ -42,34 +42,37 @@ export const personal = {
     { label: "Instagram", href: "https://www.instagram.com/bhrgv.04?gwpx=MXdqMXgzMzF0cGVtaA==" },
   ] satisfies SocialLink[],
   roles: [
-    "Software Developer",
-    "Data Science Enthusiast",
-    "Full Stack Developer",
-    "Problem Solver",
+    "Data Analysis",
+    "Artificial Intelligence",
+    "Web Development",
   ],
   about: [
     [
-      { text: "I am a final-year " },
-      { text: "Computer Science and Engineering", accent: true },
+      { text: "Curiosity has a way of turning random thoughts into actual projects. I find myself wondering" },
+      { text: " how technology could make things better?", accent: true },
       {
-        text: " student. Replace this paragraph with where you study and the kind of software you enjoy building.",
+        text: " Some of these ideas stay as thoughts, while others turn into experiments.",
       },
     ],
     [
-      { text: "I spend my time between " },
-      { text: "software engineering", accent: true },
+      { text: "Most of my work revolves around data analytics, along the way I also enjoy exploring AI, working with cloud technologies, and bringing everything together through web development, because apparently sticking to just one thing was never really my style." },
+      { text: " Python", accent: true },
+      { text: ", " },
+      { text: " SQL", accent: true },
       { text: " and " },
-      { text: "data science", accent: true },
-      {
-        text: ". Replace this with the subjects, tools, and questions you actually care about.",
-      },
+      { text: " Java", accent: true },
+      { text: " are some of the languages I spend most of my time with." },
     ],
     [
-      { text: "I want a first role where I can write " },
-      { text: "careful code", accent: true },
-      {
-        text: ", learn from a team, and contribute to products that still make sense after launch. Replace this with your own career goals.",
-      },
+      { text: "I'm still exploring, learning, building, breaking things, and occasionally wondering why the code worked yesterday but refuses to work today. The goal is simple: keep " },
+      { text: "getting better", accent: true },
+      { text: ", work on" },
+      { text: " interesting problems", accent: true },
+      { text: ", " },
+      { text: "learn from good people", accent: true },
+      { text: ", and turn more of those "},
+      { text: "random ideas into something useful", accent: true },
+      { text: ". "},
     ],
   ] satisfies TextRun[][],
   seo: {

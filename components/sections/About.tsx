@@ -17,7 +17,7 @@ export function About() {
             <p className="text-3xl tracking-[-0.04em] text-ink sm:text-4xl">{personal.name}</p>
             <p className="mt-2 text-base text-secondary">{personal.role}</p>
             <p className="mt-4 flex flex-wrap items-baseline gap-x-3 gap-y-1 text-xl tracking-[-0.03em] text-ink">
-              <span className="text-muted">Working toward</span>
+              <span className="text-muted">Working towards</span>
               <RoleCycle />
             </p>
             <div className="mt-4">
