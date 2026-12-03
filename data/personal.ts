@@ -29,8 +29,9 @@ export const personal = {
   location: "City, Country",
   availability: "Open to internships and graduate roles",
   email: "you@example.com",
+  greeting: "Hello.",
   intro:
-    "A short introduction for the profile panel. Replace this with one or two sentences about the work you want to be known for.",
+    "A short description of you. Replace this with one or two sentences about who you are and the work you want to be known for.",
   resumePath: "/resume/resume.pdf",
   resumeLabel: "Resume",
   profileImage: "/images/profile.svg",

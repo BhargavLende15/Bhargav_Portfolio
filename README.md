@@ -1,6 +1,6 @@
 # Portfolio
 
-A personal site for a final-year Computer Science student. The desktop layout keeps a fixed profile panel on the left and scrolls the sections on the right. All personal content lives in `data/` so the components stay untouched when you edit your details.
+A personal site for a final-year Computer Science student. The page scrolls as one document: a greeting, then About with your photograph, then the remaining sections. All personal content lives in `data/` so the components stay untouched when you edit your details.
 
 This repository was generated as a working application with placeholder copy, a placeholder photograph, and a placeholder resume. Replace those before you share the site. The sample projects are layout examples, not a record of finished work.
 

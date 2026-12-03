@@ -80,12 +80,12 @@ export function Contact() {
     <section
       id="contact"
       aria-labelledby="contact-heading"
-      className="scroll-mt-20 border-t border-line px-6 py-16 sm:px-10 sm:py-20 lg:px-14 lg:py-24"
+      className="scroll-mt-20 border-t border-line py-12 sm:py-16"
     >
       <SectionHeading index="05" title="Contact" id="contact-heading" />
-      <div className="mt-8 grid gap-10 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-12">
+      <div className="mt-8 grid items-start gap-8 lg:grid-cols-[minmax(0,0.72fr)_minmax(0,1.28fr)] lg:gap-10">
         <div>
-          <h3 className="text-4xl tracking-[-0.045em] text-ink sm:text-5xl">Start a conversation.</h3>
+          <h3 className="text-3xl tracking-[-0.04em] text-ink">Start a conversation.</h3>
           <p className="mt-5 max-w-md text-sm leading-7 text-secondary sm:text-base">
             Write with a question, a role, or a project. Messages are delivered with Resend after the server
             environment variables are configured.

@@ -24,21 +24,7 @@ export function scrollToSection(id: string): void {
   }
 
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const behavior: ScrollBehavior = reduce ? "auto" : "smooth";
-  const desktop = window.matchMedia("(min-width: 1024px)").matches;
-  const scroller = document.getElementById("content-scroll");
-
-  if (desktop && scroller) {
-    const top =
-      target.getBoundingClientRect().top -
-      scroller.getBoundingClientRect().top +
-      scroller.scrollTop -
-      72;
-
-    scroller.scrollTo({ top, behavior });
-  } else {
-    target.scrollIntoView({ behavior, block: "start" });
-  }
+  target.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
 
   window.history.replaceState(null, "", `#${id}`);
 }

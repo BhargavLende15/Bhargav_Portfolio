@@ -94,102 +94,102 @@ export function ProjectCarousel({ items = projects }: { items?: Project[] }) {
               }
             }}
           >
-            <div className="relative aspect-[16/10] overflow-hidden border border-line bg-card">
-              <Image
-                src={project.image}
-                alt={project.imageAlt}
-                fill
-                priority={index === 0}
-                unoptimized
-                sizes="(min-width: 1280px) 52vw, (min-width: 1024px) 58vw, 100vw"
-                className="object-cover"
-              />
-              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-background/70 via-transparent to-transparent" />
-              <p className="absolute left-4 top-4 font-mono text-[11px] tracking-[0.18em] text-accent">
-                Placeholder
-              </p>
-              <p className="absolute bottom-4 right-4 font-mono text-4xl tracking-tight text-ink/80">
-                {padIndex(index + 1)}
-              </p>
-            </div>
-
-            <div className="mt-6 flex flex-col gap-6 sm:mt-8">
-              <div className="flex flex-wrap items-end justify-between gap-4">
-                <div>
-                  <p className="font-mono text-[11px] tracking-[0.18em] text-muted">
-                    {padIndex(index + 1)} / {padIndex(total)}
-                  </p>
-                  <h3 className="mt-2 text-3xl tracking-[-0.04em] text-ink sm:text-4xl">
-                    {project.title}
-                  </h3>
-                </div>
-                <div className="flex items-center gap-2">
-                  <button
-                    type="button"
-                    onClick={() => goTo(index - 1)}
-                    disabled={index === 0}
-                    aria-label="Previous project"
-                    className="flex h-11 w-11 items-center justify-center border border-line text-ink transition-colors hover:border-accent hover:text-accent disabled:cursor-not-allowed disabled:opacity-30 disabled:hover:border-line disabled:hover:text-ink"
-                  >
-                    <ArrowLeft className="size-4" aria-hidden="true" />
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => goTo(index + 1)}
-                    disabled={index === total - 1}
-                    aria-label="Next project"
-                    className="flex h-11 w-11 items-center justify-center border border-line text-ink transition-colors hover:border-accent hover:text-accent disabled:cursor-not-allowed disabled:opacity-30 disabled:hover:border-line disabled:hover:text-ink"
-                  >
-                    <ArrowRight className="size-4" aria-hidden="true" />
-                  </button>
-                </div>
+            <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-12">
+              <div className="relative aspect-[4/3] overflow-hidden border border-line bg-card">
+                <Image
+                  src={project.image}
+                  alt={project.imageAlt}
+                  fill
+                  priority={index === 0}
+                  unoptimized
+                  sizes="(min-width: 1024px) 42vw, 100vw"
+                  className="object-cover"
+                />
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-background/50 via-transparent to-transparent" />
+                <p className="absolute top-4 left-4 font-mono text-[11px] tracking-[0.18em] text-accent">
+                  Placeholder
+                </p>
+                <p className="absolute right-4 bottom-4 font-mono text-4xl tracking-tight text-ink/80">
+                  {padIndex(index + 1)}
+                </p>
               </div>
 
-              <ul className="flex flex-wrap gap-2">
-                {project.stack.map((item) => (
-                  <li
-                    key={item}
-                    className="border border-line px-2.5 py-1 font-mono text-[11px] tracking-wide text-secondary"
-                  >
-                    {item}
-                  </li>
-                ))}
-              </ul>
+              <div className="flex flex-col gap-6">
+                <div className="flex flex-wrap items-end justify-between gap-4">
+                  <div>
+                    <p className="font-mono text-[11px] tracking-[0.18em] text-muted">
+                      {padIndex(index + 1)} / {padIndex(total)}
+                    </p>
+                    <h3 className="mt-2 text-3xl tracking-[-0.04em] text-ink sm:text-4xl">{project.title}</h3>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <button
+                      type="button"
+                      onClick={() => goTo(index - 1)}
+                      disabled={index === 0}
+                      aria-label="Previous project"
+                      className="flex h-11 w-11 items-center justify-center border border-line text-ink transition-colors hover:border-accent hover:text-accent disabled:cursor-not-allowed disabled:opacity-30 disabled:hover:border-line disabled:hover:text-ink"
+                    >
+                      <ArrowLeft className="size-4" aria-hidden="true" />
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => goTo(index + 1)}
+                      disabled={index === total - 1}
+                      aria-label="Next project"
+                      className="flex h-11 w-11 items-center justify-center border border-line text-ink transition-colors hover:border-accent hover:text-accent disabled:cursor-not-allowed disabled:opacity-30 disabled:hover:border-line disabled:hover:text-ink"
+                    >
+                      <ArrowRight className="size-4" aria-hidden="true" />
+                    </button>
+                  </div>
+                </div>
 
-              <p className="max-w-2xl text-sm leading-7 text-secondary sm:text-base">{project.summary}</p>
+                <ul className="flex flex-wrap gap-2">
+                  {project.stack.map((item) => (
+                    <li
+                      key={item}
+                      className="border border-line px-2.5 py-1 font-mono text-[11px] tracking-wide text-secondary"
+                    >
+                      {item}
+                    </li>
+                  ))}
+                </ul>
 
-              <ul className="space-y-2">
-                {project.highlights.map((highlight) => (
-                  <li key={highlight} className="flex gap-3 text-sm leading-6 text-secondary">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 bg-accent" aria-hidden="true" />
-                    <span>{highlight}</span>
-                  </li>
-                ))}
-              </ul>
+                <p className="text-sm leading-7 text-secondary sm:text-base">{project.summary}</p>
 
-              <div className="flex flex-wrap gap-4">
-                {project.github ? (
-                  <a
-                    href={project.github}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex items-center gap-1.5 text-sm text-ink transition-colors hover:text-accent"
-                  >
-                    GitHub
-                    <ArrowUpRight className="size-4" aria-hidden="true" />
-                  </a>
-                ) : null}
-                {project.demo ? (
-                  <a
-                    href={project.demo}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex items-center gap-1.5 text-sm text-ink transition-colors hover:text-accent"
-                  >
-                    Live demo
-                    <ArrowUpRight className="size-4" aria-hidden="true" />
-                  </a>
-                ) : null}
+                <ul className="space-y-2">
+                  {project.highlights.map((highlight) => (
+                    <li key={highlight} className="flex gap-3 text-sm leading-6 text-secondary">
+                      <span className="mt-2 h-1.5 w-1.5 shrink-0 bg-accent" aria-hidden="true" />
+                      <span>{highlight}</span>
+                    </li>
+                  ))}
+                </ul>
+
+                <div className="flex flex-wrap gap-4">
+                  {project.github ? (
+                    <a
+                      href={project.github}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center gap-1.5 text-sm text-ink transition-colors hover:text-accent"
+                    >
+                      GitHub
+                      <ArrowUpRight className="size-4" aria-hidden="true" />
+                    </a>
+                  ) : null}
+                  {project.demo ? (
+                    <a
+                      href={project.demo}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center gap-1.5 text-sm text-ink transition-colors hover:text-accent"
+                    >
+                      Live demo
+                      <ArrowUpRight className="size-4" aria-hidden="true" />
+                    </a>
+                  ) : null}
+                </div>
               </div>
             </div>
           </motion.article>

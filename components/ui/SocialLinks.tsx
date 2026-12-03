@@ -37,13 +37,14 @@ const icons = {
 
 type SocialLinksProps = {
   links?: SocialLink[];
+  orientation?: "row" | "column";
 };
 
-export function SocialLinks({ links = personal.socials }: SocialLinksProps) {
+export function SocialLinks({ links = personal.socials, orientation = "row" }: SocialLinksProps) {
   const reduce = useReducedMotion();
 
   return (
-    <ul className="flex items-center gap-2">
+    <ul className={`flex items-center gap-2 ${orientation === "column" ? "flex-col" : ""}`}>
       {links.map((link) => {
         const Icon = icons[link.label];
 
