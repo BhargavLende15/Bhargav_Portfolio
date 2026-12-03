@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img">
+  <rect width="800" height="1000" fill="#111317"/>
+  <rect x="70" y="90" width="660" height="820" fill="#15171A" stroke="#292D32"/>
+  <circle cx="400" cy="380" r="118" fill="#1B1E23"/>
+  <path d="M230 760c40-120 110-180 170-180s130 60 170 180" fill="#1B1E23"/>
+  <path d="M70 760H730" stroke="#C5F36B" stroke-width="2"/>
+  <text x="92" y="150" fill="#C5F36B" font-family="ui-monospace, monospace" font-size="18" letter-spacing="6">PLACEHOLDER</text>
+  <text x="92" y="860" fill="#E9EBE6" font-family="Georgia, serif" font-size="84">YN</text>
+</svg>

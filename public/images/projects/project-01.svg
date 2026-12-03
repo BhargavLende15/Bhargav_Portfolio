@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750">
+  <rect width="1200" height="750" fill="#111317"/>
+  <rect x="70" y="70" width="1060" height="610" fill="#15171A" stroke="#292D32"/>
+  <rect x="120" y="430" width="70" height="160" fill="#292D32"/>
+  <rect x="220" y="340" width="70" height="250" fill="#3A3F46"/>
+  <rect x="320" y="250" width="70" height="340" fill="#C5F36B"/>
+  <rect x="420" y="300" width="70" height="290" fill="#292D32"/>
+  <rect x="520" y="190" width="70" height="400" fill="#E9EBE6"/>
+  <text x="680" y="250" fill="#A4A7AE" font-family="ui-monospace, monospace" font-size="22" letter-spacing="4">SAMPLE 01</text>
+  <text x="680" y="330" fill="#E9EBE6" font-family="Georgia, serif" font-size="64">Analytics</text>
+  <text x="680" y="390" fill="#70747D" font-family="ui-sans-serif, sans-serif" font-size="22">Placeholder visual</text>
+</svg>
