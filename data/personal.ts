@@ -22,24 +22,24 @@ export const navItems = [
 ] as const;
 
 export const personal = {
-  name: "Your Name",
-  initials: "YN",
+  name: "Bhargav Lende",
+  initials: "Bhrgv",
   role: "Final-year Computer Science Student",
-  tagline: "Software, data, and problems worth staying with.",
-  location: "City, Country",
+  tagline: "Trying to gain a little more experience with every build.",
+  location: "Nagpur, India",
   availability: "Open to internships and graduate roles",
-  email: "you@example.com",
-  greeting: "Hello.",
+  email: "bhargavlende11@gmail.com",
+  greeting: "Hey there, I'm",
   intro:
-    "A short description of you. Replace this with one or two sentences about who you are and the work you want to be known for.",
+    "I'm into data analysis, uncovering insights through dashboards, continuously exploring AI, and building things for the web.",
   resumePath: "/resume/resume.pdf",
   resumeLabel: "Resume",
   profileImage: "/images/profile.svg",
   profileAlt: "Placeholder profile photograph. Replace public/images/profile.svg with your photo.",
   socials: [
-    { label: "GitHub", href: "https://github.com/your-username" },
-    { label: "LinkedIn", href: "https://www.linkedin.com/in/your-username" },
-    { label: "Instagram", href: "https://www.instagram.com/your-username" },
+    { label: "GitHub", href: "https://github.com/BhargavLende15" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/bhargav-lende-4b0232325/" },
+    { label: "Instagram", href: "https://www.instagram.com/bhrgv.04?gwpx=MXdqMXgzMzF0cGVtaA==" },
   ] satisfies SocialLink[],
   roles: [
     "Software Developer",
