@@ -23,7 +23,9 @@ export function Education() {
                     <span className="text-muted"> · </span>
                     {entry.stream}
                   </p>
-                  <p className="mt-2 text-sm leading-6 text-muted">{entry.description}</p>
+                  <p className="mt-2 text-sm leading-6 text-muted whitespace-pre-line">
+                    {entry.description}
+                  </p>
                 </div>
               </div>
             </Reveal>

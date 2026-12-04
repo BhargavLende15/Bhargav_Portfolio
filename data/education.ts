@@ -13,27 +13,27 @@ export type EducationEntry = {
 
 export const education: EducationEntry[] = [
   {
-    period: "2022 — 2026",
-    institution: "Your University",
-    degree: "Bachelor of Engineering",
-    stream: "Computer Science and Engineering",
+    period: "2023 — present",
+    institution: "Shri Ramdeobaba College of Engineering & Management, Nagpur",
+    degree: "B.Tech",
+    stream: "Data Science",
     description:
-      "Replace this with a short note about your degree, coursework, or academic focus. This is placeholder copy.",
+      "Pursuing Bachelor of Technology (B.Tech) in Computer Science and Engineering – Data Science,\nHonours in Web Development.",
   },
   {
-    period: "2020 — 2022",
-    institution: "Your Junior College",
+    period: "2021 — 2023",
+    institution: "School of Scholars, Wanadongri",
     degree: "Higher Secondary",
     stream: "Science",
     description:
-      "Replace this with a short note about your junior college. This is placeholder copy.",
+      "",
   },
   {
-    period: "Until 2020",
-    institution: "Your School",
+    period: "Until 2021",
+    institution: "Bhavans, Shrikrishna Nagar",
     degree: "Secondary School",
     stream: "General curriculum",
     description:
-      "Replace this with a short note about your school. This is placeholder copy.",
+      "",
   },
 ];

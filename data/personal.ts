@@ -49,9 +49,9 @@ export const personal = {
   about: [
     [
       { text: "Curiosity has a way of turning random thoughts into actual projects. I find myself wondering" },
-      { text: " how technology could make things better?", accent: true },
+      { text: " how technology could make things better", accent: true },
       {
-        text: " Some of these ideas stay as thoughts, while others turn into experiments.",
+        text: "? Some of these ideas stay as thoughts, while others turn into experiments.",
       },
     ],
     [
