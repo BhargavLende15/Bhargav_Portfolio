@@ -10,8 +10,7 @@ export function Projects() {
     >
       <SectionHeading index="03" title="Projects" id="projects-heading" />
       <p className="mt-6 max-w-2xl text-sm leading-7 text-secondary sm:text-base">
-        Four sample slides show the carousel. They are layout placeholders, not a record of finished work. Edit{" "}
-        <span className="text-ink">data/projects.ts</span> when you are ready to add your own.
+        
       </p>
       <ProjectCarousel />
     </section>

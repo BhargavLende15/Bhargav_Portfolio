@@ -18,34 +18,36 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    slug: "sample-analytics",
-    title: "Sample Analytics Board",
+    slug: "RIS",
+    title: "Revenue Intelligence Suite",
     summary:
-      "Placeholder project for the portfolio layout. Replace this card with work you have actually built.",
+      "Built a revenue analytics platform that brings together business data to track performance, spot revenue leakage and forecast trends using machine learning.",
     highlights: [
-      "Replace with a real constraint you solved.",
-      "Replace with a technical choice you made.",
-      "Replace with who the project served.",
+      "Analyzed 10 interconnected datasets to identify revenue leakage.",
+      "Implemented Linear Regression, Random Forest, K-Means and Isolation Forest models.",
+      "Added SHAP explanations and an interactive analytics dashboard.",
     ],
-    stack: ["Next.js", "TypeScript", "PostgreSQL"],
+    stack: ["Python", "SQL", "Dash & Plotly"],
     image: "/images/projects/project-01.svg",
     imageAlt: "Abstract placeholder graphic for the sample analytics project.",
-    github: "https://github.com/your-username",
-    demo: "https://example.com",
+    github: "https://github.com/BhargavLende15/Revenue-Intelligence-Suite-RIS-.git",
+    demo: "https://revenue-intelligence-suite-ris.onrender.com/",
   },
   {
-    slug: "sample-api",
-    title: "Sample Service API",
+    slug: "Webintel",
+    title: "AI Website Intelligence",
     summary:
-      "Placeholder project for the portfolio layout. Swap in a repository you maintain before publishing.",
+      "WebIntel is an AI-powered website assessment platform that evaluates digital readiness through intelligent scoring, visual analytics, and actionable insights.",
     highlights: [
-      "Replace with an interface you designed.",
-      "Replace with a reliability detail worth mentioning.",
+      "Developed a custom website crawler and analysis engine.",
+      "Evaluates seven parameters: Performance, SEO, Accessibility, Security, AI Readiness, Content Quality, and Mobile Experience.",
+      "Implemented weighted scoring, automated recommendations, interactive dashboards, and a Gemini-powered AI assistant.",
     ],
-    stack: ["Node.js", "REST", "Redis"],
+    stack: ["React", "FastAPI", "PostgreSQL"],
     image: "/images/projects/project-02.svg",
     imageAlt: "Abstract placeholder graphic for the sample API project.",
-    github: "https://github.com/your-username",
+    github: "https://github.com/BhargavLende15/WebIntel.git",
+    demo: "https://webintel-e5e8.onrender.com/",
   },
   {
     slug: "sample-study",
@@ -63,6 +65,20 @@ export const projects: Project[] = [
   },
   {
     slug: "sample-interface",
+    title: "Sample Interface",
+    summary:
+      "Placeholder project for the portfolio layout. Point this card at an interface you designed and shipped.",
+    highlights: [
+      "Replace with the interaction you refined.",
+      "Replace with the stack behind the interface.",
+    ],
+    stack: ["React", "Tailwind CSS", "Framer Motion"],
+    image: "/images/projects/project-04.svg",
+    imageAlt: "Abstract placeholder graphic for the sample interface project.",
+    demo: "https://example.com",
+  },
+  {
+    slug: "AMSS",
     title: "Sample Interface",
     summary:
       "Placeholder project for the portfolio layout. Point this card at an interface you designed and shipped.",

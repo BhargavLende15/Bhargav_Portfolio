@@ -76,8 +76,8 @@ export const personal = {
     ],
   ] satisfies TextRun[][],
   seo: {
-    title: "Your Name — Computer Science Student",
+    title: "Bhargav Lende",
     description:
-      "Portfolio of Your Name, a final-year computer science engineering student. Replace this description before you publish the site.",
+      "Portfolio of Bhargav Lende, a final-year Data science engineering student.",
   },
 };
