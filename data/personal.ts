@@ -34,7 +34,7 @@ export const personal = {
     "I'm into exploring data, uncovering trends, turning insights into dashboards, discovering what AI can do, and building things for the web.",
   resumePath: "/resume/resume.pdf",
   resumeLabel: "Resume",
-  profileImage: "/images/profile.svg",
+  profileImage: "/images/profile.png",
   profileAlt: "Placeholder profile photograph. Replace public/images/profile.svg with your photo.",
   socials: [
     { label: "GitHub", href: "https://github.com/BhargavLende15" },
