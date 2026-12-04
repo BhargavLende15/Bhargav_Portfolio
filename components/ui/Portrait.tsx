@@ -10,7 +10,7 @@ export function Portrait() {
 
   return (
     <motion.div
-      className="relative w-full aspect-[4/5] overflow-hidden border border-line bg-card shadow-[0_0_0_1px_rgba(197,243,107,0.04),0_30px_80px_rgba(197,243,107,0.05)]"
+      className="relative w-[87%] aspect-[4/5] overflow-hidden border border-line bg-card shadow-[0_0_0_1px_rgba(197,243,107,0.04),0_30px_80px_rgba(197,243,107,0.05)]"
       whileHover={reduce ? undefined : "hover"}
       initial="rest"
     >
