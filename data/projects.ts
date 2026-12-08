@@ -35,7 +35,7 @@ export const projects: Project[] = [
   },
   {
     slug: "Webintel",
-    title: "AI Website Intelligence",
+    title: "AI powered Website Intell.",
     summary:
       "WebIntel is an AI-powered website assessment platform that evaluates digital readiness through intelligent scoring, visual analytics, and actionable insights.",
     highlights: [
@@ -50,32 +50,35 @@ export const projects: Project[] = [
     demo: "https://webintel-e5e8.onrender.com/",
   },
   {
-    slug: "sample-study",
-    title: "Sample Data Study",
+    slug: "AMS",
+    title: "Attendance Mgmt. System",
     summary:
-      "Placeholder project for the portfolio layout. Use this slot for a data or machine-learning exercise you completed.",
+      "A Spring Boot-based attendance system with an automated CI/CD pipeline, deploying containerized applications across multiple AWS EC2 instances.",
     highlights: [
-      "Replace with the dataset or question.",
-      "Replace with the method you used.",
-      "Replace with what you would do differently.",
+      "Automated testing and build pipelines using Jenkins.",
+      "Dockerized deployment with Amazon ECR and AWS EC2.",
+      "Rolling updates with health checks and load balancing.",
     ],
-    stack: ["Python", "Pandas", "scikit-learn"],
-    image: "/images/projects/project-03.svg",
+    stack: ["Spring Boot", "Jenkins", "Docker", "AWS"],
+    image: "/images/projects/project-03.png",
     imageAlt: "Abstract placeholder graphic for the sample data study.",
+    github: "https://github.com/BhargavLende15/attendance-mgmt-sys.git",
   },
   {
-    slug: "sample-interface",
-    title: "Sample Interface",
+    slug: "DAP",
+    title: "Deforestation Analysis Project",
     summary:
-      "Placeholder project for the portfolio layout. Point this card at an interface you designed and shipped.",
+      "An interactive geospatial analytics platform that analyzes historical forest-loss patterns across the Indian Subcontinent, visualizes deforestation hotspots, and forecasts future trends using machine learning.",
     highlights: [
-      "Replace with the interaction you refined.",
-      "Replace with the stack behind the interface.",
+      "Analyze forest-loss patterns across 6 countries.",
+      "Visualize geographical hotspots and historical trends.",
+      "Forecast future forest loss using Linear Regression.",
     ],
-    stack: ["React", "Tailwind CSS", "Framer Motion"],
+    stack: ["Python", "Scikit-learn", "Streamlit", "Plotly"],
     image: "/images/projects/project-04.svg",
     imageAlt: "Abstract placeholder graphic for the sample interface project.",
-    demo: "https://example.com",
+    github: "https://github.com/BhargavLende15/Deforestation_analysis.git",
+    demo: "https://bhargavlende15-deforestation-analysis-appapp-mnl1gu.streamlit.app/",
   },
   {
     slug: "AMSS",

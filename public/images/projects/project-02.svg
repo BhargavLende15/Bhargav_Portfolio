@@ -1,13 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750">
-  <rect width="1200" height="750" fill="#111317"/>
-  <rect x="70" y="70" width="1060" height="610" fill="#0D0E11" stroke="#292D32"/>
-  <circle cx="120" cy="120" r="7" fill="#C5F36B"/>
-  <circle cx="148" cy="120" r="7" fill="#292D32"/>
-  <circle cx="176" cy="120" r="7" fill="#292D32"/>
-  <text x="120" y="230" fill="#70747D" font-family="ui-monospace, monospace" font-size="24">01  route</text>
-  <text x="120" y="280" fill="#C5F36B" font-family="ui-monospace, monospace" font-size="24">02  validate</text>
-  <text x="120" y="330" fill="#E9EBE6" font-family="ui-monospace, monospace" font-size="24">03  respond</text>
-  <text x="120" y="380" fill="#70747D" font-family="ui-monospace, monospace" font-size="24">04  —</text>
-  <text x="700" y="420" fill="#A4A7AE" font-family="ui-monospace, monospace" font-size="22" letter-spacing="4">SAMPLE 02</text>
-  <text x="700" y="500" fill="#E9EBE6" font-family="Georgia, serif" font-size="64">Service</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="563" height="337" viewBox="0 0 563 337" role="img" aria-labelledby="title desc">
+  <title id="title">webIntel AI website analysis</title>
+  <desc id="desc">Minimal dark green illustration of a website being scanned and analyzed with AI, a readiness score, and analytics.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080c0b"/><stop offset=".55" stop-color="#101714"/><stop offset="1" stop-color="#080b0a"/></linearGradient>
+    <linearGradient id="lime" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#77a94d"/><stop offset="1" stop-color="#c5f36b"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#a6df5a" stop-opacity=".22"/><stop offset="1" stop-color="#a6df5a" stop-opacity="0"/></radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <rect width="563" height="337" fill="url(#bg)"/>
+  <ellipse cx="394" cy="221" rx="170" ry="95" fill="url(#glow)"/>
+  <g opacity=".18" stroke="#78935e" fill="none"><path d="M0 267H563"/><path d="M0 70H563" opacity=".3"/></g>
+  <!-- subtle dotted scan field -->
+  <g fill="#8fb75a" opacity=".17">
+    <circle cx="372" cy="45" r="1.2"/><circle cx="386" cy="45" r="1.2"/><circle cx="400" cy="45" r="1.2"/><circle cx="414" cy="45" r="1.2"/><circle cx="428" cy="45" r="1.2"/>
+    <circle cx="365" cy="57" r="1.2"/><circle cx="379" cy="57" r="1.2"/><circle cx="393" cy="57" r="1.2"/><circle cx="407" cy="57" r="1.2"/><circle cx="421" cy="57" r="1.2"/><circle cx="435" cy="57" r="1.2"/>
+    <circle cx="372" cy="69" r="1.2"/><circle cx="386" cy="69" r="1.2"/><circle cx="400" cy="69" r="1.2"/><circle cx="414" cy="69" r="1.2"/><circle cx="428" cy="69" r="1.2"/>
+  </g>
+  <!-- compact brand -->
+  <g transform="translate(34 40)">
+    <path d="M0 12a12 12 0 1 1 24 0a12 12 0 1 1-24 0Z" fill="none" stroke="url(#lime)" stroke-width="1.7"/>
+    <path d="M2 12h20M12 0c-5 5-5 19 0 24M12 0c5 5 5 19 0 24" fill="none" stroke="#a9d96a" stroke-width="1.1" opacity=".9"/>
+    <text x="36" y="17" fill="#d9e2d0" font-family="Inter,Arial,sans-serif" font-size="17" letter-spacing="1.2">web<tspan fill="#c5f36b" font-weight="600">Intel</tspan></text>
+  </g>
+  <!-- browser / website scan panel -->
+  <g transform="translate(62 111)">
+    <rect x="0" y="0" width="268" height="143" rx="10" fill="#0c1210" stroke="#354337" stroke-width="1.2"/>
+    <path d="M0 28H268" stroke="#354337" stroke-width="1"/>
+    <circle cx="16" cy="14" r="3" fill="#c5f36b"/><circle cx="28" cy="14" r="3" fill="#536052"/><circle cx="40" cy="14" r="3" fill="#536052"/>
+    <rect x="17" y="43" width="92" height="7" rx="3.5" fill="#354139"/>
+    <rect x="17" y="57" width="137" height="4" rx="2" fill="#26332a"/>
+    <rect x="17" y="67" width="116" height="4" rx="2" fill="#26332a"/>
+    <rect x="17" y="84" width="62" height="39" rx="5" fill="#111b14" stroke="#29382b"/>
+    <path d="M25 112l12-12 9 6 15-16" fill="none" stroke="#b7e96a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M56 90h5v5" fill="none" stroke="#b7e96a" stroke-width="1.5"/>
+    <rect x="91" y="86" width="66" height="6" rx="3" fill="#354139"/>
+    <rect x="91" y="99" width="48" height="5" rx="2.5" fill="#26332a"/>
+    <rect x="91" y="111" width="76" height="5" rx="2.5" fill="#26332a"/>
+    <!-- scan line -->
+    <path d="M7 76H260" stroke="#c5f36b" stroke-width="1" opacity=".45"/>
+    <path d="M7 76H260" stroke="#c5f36b" stroke-width="5" opacity=".08" filter="url(#soft)"/>
+  </g>
+  <!-- AI / analysis badge -->
+  <g transform="translate(365 91)">
+    <circle cx="63" cy="65" r="56" fill="#0d1510" stroke="#40543a" stroke-width="1.2"/>
+    <circle cx="63" cy="65" r="43" fill="none" stroke="#344333" stroke-width="8"/>
+    <path d="M63 22a43 43 0 0 1 41 30" fill="none" stroke="url(#lime)" stroke-width="8" stroke-linecap="round"/>
+    <path d="M63 65L91 39" stroke="#c5f36b" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="63" cy="65" r="5" fill="#c5f36b"/>
+    <text x="63" y="83" text-anchor="middle" fill="#dce8d2" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.2">AI SCORE</text>
+    <text x="63" y="103" text-anchor="middle" fill="#c5f36b" font-family="Arial,sans-serif" font-size="8" letter-spacing="1">READINESS</text>
+  </g>
+  <!-- connected insight graph -->
+  <g fill="none" stroke="#91bd5b" stroke-width="1.3" opacity=".85">
+    <path d="M330 185C349 185 352 165 369 165"/><path d="M330 221C350 221 354 237 375 237"/>
+    <path d="M375 237l25-13 23 7 27-31" stroke="#b9e86b" stroke-width="1.7"/>
+  </g>
+  <g fill="#c5f36b"><circle cx="330" cy="185" r="2.4"/><circle cx="369" cy="165" r="2.4"/><circle cx="375" cy="237" r="2.4"/><circle cx="400" cy="224" r="2.4"/><circle cx="423" cy="231" r="2.4"/><circle cx="450" cy="200" r="3"/></g>
+  <!-- tiny metric bars -->
+  <g transform="translate(393 265)" fill="url(#lime)" opacity=".9"><rect x="0" y="16" width="8" height="13" rx="1"/><rect x="13" y="9" width="8" height="20" rx="1"/><rect x="26" y="2" width="8" height="27" rx="1"/><rect x="39" y="-5" width="8" height="34" rx="1"/></g>
+  <text x="453" y="294" fill="#81917d" font-family="Arial,sans-serif" font-size="8" letter-spacing="1.6">ANALYZE · INSIGHT · IMPROVE</text>
 </svg>

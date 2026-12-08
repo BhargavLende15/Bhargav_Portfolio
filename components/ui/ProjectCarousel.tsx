@@ -107,7 +107,7 @@ export function ProjectCarousel({ items = projects }: { items?: Project[] }) {
                 />
                 <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-background/50 via-transparent to-transparent" />
                 <p className="absolute top-4 left-4 font-mono text-[11px] tracking-[0.18em] text-accent">
-                  Placeholder
+                    
                 </p>
                 <p className="absolute right-4 bottom-4 font-mono text-4xl tracking-tight text-ink/80">
                   {padIndex(index + 1)}
