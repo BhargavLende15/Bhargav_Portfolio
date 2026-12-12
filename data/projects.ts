@@ -82,16 +82,17 @@ export const projects: Project[] = [
   },
   {
     slug: "Learnova",
-    title: "Learnova : AI Roadmap Generator",
+    title: "AI based Roadmap Generator",
     summary:
-      "Placeholder project for the portfolio layout. Point this card at an interface you designed and shipped.",
+      "An AI-powered adaptive learning platform that assesses skills, identifies knowledge gaps, and generates personalized learning roadmaps based on career goals.",
     highlights: [
-      "Replace with the interaction you refined.",
-      "Replace with the stack behind the interface.",
+      "Adaptive skill assessments with dynamic difficulty levels and proficiency scoring..",
+      "Personalized three-phase roadmaps with performance-based adjustments.",
+      "Progress tracking, skill mapping, gamification, and an AI-powered learning assistant.",
     ],
-    stack: ["React", "Tailwind CSS", "Framer Motion"],
-    image: "/images/projects/project-04.svg",
+    stack: ["Python", "FastAPI", "Next.js", "SQLAlchemy", "OpenAI API"],
+    image: "/images/projects/project-05.png",
     imageAlt: "Abstract placeholder graphic for the sample interface project.",
-    demo: "https://example.com",
+    github: "https://github.com/BhargavLende15/learnova_frontend.git",
   },
 ];
