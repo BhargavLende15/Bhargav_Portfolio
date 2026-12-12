@@ -75,14 +75,14 @@ export const projects: Project[] = [
       "Forecast future forest loss using Linear Regression.",
     ],
     stack: ["Python", "Scikit-learn", "Streamlit", "Plotly"],
-    image: "/images/projects/project-04.svg",
+    image: "/images/projects/project-04.png",
     imageAlt: "Abstract placeholder graphic for the sample interface project.",
     github: "https://github.com/BhargavLende15/Deforestation_analysis.git",
     demo: "https://bhargavlende15-deforestation-analysis-appapp-mnl1gu.streamlit.app/",
   },
   {
-    slug: "AMSS",
-    title: "Sample Interface",
+    slug: "Learnova",
+    title: "Learnova : AI Roadmap Generator",
     summary:
       "Placeholder project for the portfolio layout. Point this card at an interface you designed and shipped.",
     highlights: [
