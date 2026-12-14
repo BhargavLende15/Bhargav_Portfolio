@@ -1,4 +1,5 @@
 import { Navbar } from "@/components/layout/Navbar";
+import { Footer } from "@/components/layout/Footer";
 import { SideRail } from "@/components/layout/SideRail";
 import { VerticalEmail } from "@/components/layout/VerticalEmail";
 import { About } from "@/components/sections/About";
@@ -26,9 +27,7 @@ export function SiteShell() {
         <Projects />
         <Volunteering />
         <Contact />
-        <footer className="border-t border-line py-8 text-center text-xs text-muted">
-          Replace the placeholder copy, photograph, and resume before you share this site.
-        </footer>
+        <Footer />
       </main>
       <SideRail />
       <VerticalEmail />

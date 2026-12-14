@@ -75,6 +75,10 @@ export const personal = {
       { text: ". "},
     ],
   ] satisfies TextRun[][],
+  footer: {
+    name: "Bhargav Lende",
+    credit: "Designed & developed with curiosity.",
+  },
   seo: {
     title: "Bhargav Lende",
     description:
