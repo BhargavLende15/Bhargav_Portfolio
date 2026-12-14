@@ -1,7 +1,7 @@
 import { personal } from "@/data/personal";
 import { ScrollCue } from "@/components/ui/ScrollCue";
 import { SocialLinks } from "@/components/ui/SocialLinks";
-import { Download } from "lucide-react";
+import { FileText } from "lucide-react";
 
 export function Intro() {
   return (
@@ -25,10 +25,11 @@ export function Intro() {
         <SocialLinks />
         <a
           href={personal.resumePath}
-          download
+          target="_blank"
+          rel="noreferrer"
           className="inline-flex h-11 items-center gap-2 border border-line px-4 text-[11px] uppercase tracking-[0.16em] text-ink transition-colors hover:border-accent hover:text-accent"
         >
-          <Download className="size-3.5" aria-hidden="true" />
+          <FileText className="size-3.5" aria-hidden="true" />
           {personal.resumeLabel}
         </a>
       </div>

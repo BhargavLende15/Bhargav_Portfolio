@@ -1,6 +1,6 @@
 import { personal } from "@/data/personal";
 import { SocialLinks } from "@/components/ui/SocialLinks";
-import { Download } from "lucide-react";
+import { FileText } from "lucide-react";
 
 export function SideRail() {
   return (
@@ -8,11 +8,12 @@ export function SideRail() {
       <SocialLinks orientation="column" />
       <a
         href={personal.resumePath}
-        download
-        aria-label="Download resume"
+        target="_blank"
+        rel="noreferrer"
+        aria-label="View resume"
         className="mt-2 flex h-11 w-11 items-center justify-center border border-line text-secondary transition-colors hover:border-accent hover:text-accent"
       >
-        <Download className="size-4" aria-hidden="true" />
+        <FileText className="size-4" aria-hidden="true" />
       </a>
     </div>
   );
