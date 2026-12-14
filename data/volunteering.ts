@@ -9,40 +9,53 @@ export type VolunteeringEntry = {
   duration: string;
   description: string;
   contributions: string[];
+  github?: string;
+  certificate?: string;
 };
 
 export const volunteering: VolunteeringEntry[] = [
   {
-    organization: "Campus Technical Club",
-    position: "Student volunteer",
-    duration: "2024 — Present",
+    organization: "Carrier x Infocepts | Orange Promptathon 2026",
+    position: "1st Runner-Up",
+    duration: "May 2026",
     description:
-      "Placeholder role. Replace this with the organization, what you were responsible for, and why it mattered.",
+      "Developed an AI-powered HVAC optimization solution using machine learning and 3D simulation to improve energy efficiency and reduce energy costs by a projected 30%.",
     contributions: [
-      "Replace with a recurring responsibility.",
-      "Replace with an event, system, or group you supported.",
+    ],
+    github: "https://github.com/BhargavLende15/hvac_3D_model.git",
+  },
+  {
+    organization: "IIT Kharagpur | NPTEL",
+    position: "Data Structure and Algorithms using Java",
+    duration: "Jul - Oct 2024",
+    description:
+      "Applied data structures, algorithm design, and Java programming concepts through weekly assignments and a proctored examination, earning an Elite grade with 71%.",
+    contributions: [
+    ],
+    certificate: "https://drive.google.com/file/d/1n1Z2J_Vfmc1wIZAzuh3wiB9NpNtiNpRp/view",
+  },
+  {
+    organization: "REEF",
+    position: "Resource Head",
+    duration: "2024 - Present",
+    description:
+      "Shri Ramdeobaba Engineers for Environment Forum aka REEF",
+    contributions: [
+      "Led team coordination and task delegation.",
+      "Managed event photography and documentation.",
+      "Coordinated resources, logistics, and team activities.",
     ],
   },
   {
-    organization: "Community Workshop Series",
-    position: "Session facilitator",
-    duration: "2023 — 2024",
+    organization: "DASCA",
+    position: "Photography Co-Head",
+    duration: "2025",
     description:
-      "Placeholder role. Replace this with a short description of the people you worked with.",
+      "Data Science Association, RBU",
     contributions: [
-      "Replace with a session or resource you helped run.",
-      "Replace with a collaboration worth naming.",
-    ],
-  },
-  {
-    organization: "Department Student Body",
-    position: "Coordinator",
-    duration: "2023",
-    description:
-      "Placeholder role. Replace this with the scope of the position and the time you held it.",
-    contributions: [
-      "Replace with a coordination task.",
-      "Replace with an outcome you can describe plainly.",
+      "Managed event photography and visual documentation.",
+      "Coordinated with teams to ensure event coverage and timely content delivery.",
+      "Led photography team coordination and task allocation.",
     ],
   },
 ];
