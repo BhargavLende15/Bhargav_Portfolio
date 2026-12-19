@@ -22,7 +22,7 @@ export const volunteering: VolunteeringEntry[] = [
       "Developed an AI-powered HVAC optimization solution using machine learning and 3D simulation to improve energy efficiency and reduce energy costs by a projected 30%.",
     contributions: [
     ],
-    github: "https://github.com/BhargavLende15/hvac_3D_model.git",
+    github: "https://github.com/Knchn-1/comfort-intelligence",
   },
   {
     organization: "IIT Kharagpur | NPTEL",
