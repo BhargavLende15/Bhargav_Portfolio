@@ -112,6 +112,18 @@ export function Volunteering() {
                     </a>
                   )}
 
+                  {entry.demo && (
+                    <a
+                      href={entry.demo}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center gap-1.5 text-sm text-ink transition-colors hover:text-accent"
+                    >
+                      Live Demo
+                      <ArrowUpRight className="size-4" />
+                    </a>
+                  )}
+
                   {entry.certificate && (
                     <a
                       href={entry.certificate}

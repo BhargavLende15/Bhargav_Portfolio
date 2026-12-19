@@ -10,6 +10,7 @@ export type VolunteeringEntry = {
   description: string;
   contributions: string[];
   github?: string;
+  demo?: string;
   certificate?: string;
 };
 
@@ -22,7 +23,8 @@ export const volunteering: VolunteeringEntry[] = [
       "Developed an AI-powered HVAC optimization solution using machine learning and 3D simulation to improve energy efficiency and reduce energy costs by a projected 30%.",
     contributions: [
     ],
-    github: "https://github.com/Knchn-1/comfort-intelligence",
+    github: "https://github.com/BhargavLende15/comfort-intelligence.git",
+    demo: "https://comfort-os-frontend.onrender.com/",
   },
   {
     organization: "IIT Kharagpur | NPTEL",
