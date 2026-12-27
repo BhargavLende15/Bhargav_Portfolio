@@ -18,6 +18,36 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "AMS",
+    title: "Attendance Mgmt. System",
+    summary:
+      "A Spring Boot-based attendance system with an automated CI/CD pipeline, deploying containerized applications across multiple AWS EC2 instances.",
+    highlights: [
+      "Automated testing and build pipelines using Jenkins.",
+      "Dockerized deployment with Amazon ECR and AWS EC2.",
+      "Rolling updates with health checks and load balancing.",
+    ],
+    stack: ["Spring Boot", "Jenkins", "Docker", "AWS"],
+    image: "/images/projects/project-03.png",
+    imageAlt: "Abstract placeholder graphic for the sample data study.",
+    github: "https://github.com/BhargavLende15/attendance-mgmt-sys.git",
+  },
+  {
+    slug: "ClaimWise",
+    title: "AI-Assisted Insurance Claims",
+    summary:
+      "A full-stack insurance claims platform that streamlines document processing, policy validation, fraud-risk assessment, and AI-assisted claim investigation.",
+    highlights: [
+      "Built an automated policy validation and payout estimation engine.",
+      "Integrated document extraction, OCR, and Ollama-powered RAG investigation.",
+      "Implemented JWT authentication, role-based access, and audit tracking.",
+    ],
+    stack: ["Spring Boot", "React", "PostgreSQL", "Ollama",  "Docker"],
+    image: "/images/projects/project-06.png",
+    imageAlt: "Abstract placeholder graphic for the sample data study.",
+    github: "https://github.com/BhargavLende15/ClaimWise.git",
+  },
+  {
     slug: "RIS",
     title: "Revenue Intelligence Suite",
     summary:
@@ -48,21 +78,6 @@ export const projects: Project[] = [
     imageAlt: "Abstract placeholder graphic for the sample API project.",
     github: "https://github.com/BhargavLende15/WebIntel.git",
     demo: "https://webintel-e5e8.onrender.com/",
-  },
-  {
-    slug: "AMS",
-    title: "Attendance Mgmt. System",
-    summary:
-      "A Spring Boot-based attendance system with an automated CI/CD pipeline, deploying containerized applications across multiple AWS EC2 instances.",
-    highlights: [
-      "Automated testing and build pipelines using Jenkins.",
-      "Dockerized deployment with Amazon ECR and AWS EC2.",
-      "Rolling updates with health checks and load balancing.",
-    ],
-    stack: ["Spring Boot", "Jenkins", "Docker", "AWS"],
-    image: "/images/projects/project-03.png",
-    imageAlt: "Abstract placeholder graphic for the sample data study.",
-    github: "https://github.com/BhargavLende15/attendance-mgmt-sys.git",
   },
   {
     slug: "DAP",
